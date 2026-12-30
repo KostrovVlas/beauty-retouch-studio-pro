@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights (distribute via GitHub Releases / external link)
+*.onnx
+*.pt
+*.pth
+*.engine
+
+# Local media & experiment outputs
+experiments/
+outputs/
+exports/
+results/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.log
+.env
+
+# Keep optional documentation images
+*.png
+*.jpg
+*.jpeg
+!docs/*.png
+!docs/*.jpg
+!docs/*.jpeg
